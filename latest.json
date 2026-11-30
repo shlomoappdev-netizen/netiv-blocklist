@@ -1,29 +1,29 @@
 {
   "format": "NBL1",
-  "version": 10,
-  "built_at": "2026-11-29T04:04:13.726Z",
-  "count": 975100,
+  "version": 11,
+  "built_at": "2026-11-30T13:32:32.199Z",
+  "count": 974759,
   "k": 13,
   "m": 23004160,
   "capacity": 1200000,
   "fp_rate": 0.0001,
   "full": {
-    "file": "v/10/full.bin",
-    "sha256": "7809dc25ccbf7c67e4071105617fb29a5869a8944494db3ecc7ec326d2bed4f1",
+    "file": "v/11/full.bin",
+    "sha256": "7632b9c15be695aa50ce72e3bf41d1f93db24d691aad08f7f1178578630ebb9a",
     "size": 2875573
   },
-  "payload_sha256": "2c93b4c6f836b4bae7b2fc3a969f43bbc3e09b4368c18ac0fe3bdf558a5363bb",
+  "payload_sha256": "77450c91cc4c871d6406cb23bab42028a82dcef01d5b022eb05d2ba34087c5ef",
   "delta": {
-    "from": 9,
-    "file": "v/10/delta-from-9.bin",
-    "sha256": "a4939f0086647aef6d9cdc90413af8f24eb3a5560ffa9dad17f8869315936a25",
-    "size": 46719,
-    "changed_bits": 16569
+    "from": 10,
+    "file": "v/11/delta-from-10.bin",
+    "sha256": "37b39618975c1812abd5084af369d1d76f6cba2485ddc0fae84093daf0322e13",
+    "size": 36861,
+    "changed_bits": 12146
   },
   "exceptions": [],
   "sources": {
     "hagezi": {
-      "count": 102893,
+      "count": 102634,
       "frozen": false,
       "mode": "enforce",
       "license": "GPL-3.0",
