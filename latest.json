@@ -1,24 +1,24 @@
 {
   "format": "NBL1",
-  "version": 31,
-  "built_at": "2026-12-27T10:12:32.899Z",
-  "count": 977072,
+  "version": 32,
+  "built_at": "2026-12-29T10:53:55.184Z",
+  "count": 977076,
   "k": 13,
   "m": 23004160,
   "capacity": 1200000,
   "fp_rate": 0.0001,
   "full": {
-    "file": "v/31/full.bin",
-    "sha256": "bf2bd53e7063faa10cc684c256664dfc6682ce20d954e81d6dcb649bae5a7223",
+    "file": "v/32/full.bin",
+    "sha256": "e9ac49c9835535d237a5550cbdc4df38a0ade946d6ecc434638c4c6d564e503e",
     "size": 2875573
   },
-  "payload_sha256": "cced1b17a2fdba71c39ef92aa0f4b18f026baf910e864c8d323c0e32fab9d983",
+  "payload_sha256": "548e45d52ae8474934f65615a465e8b08e186e2209a7d8b0378907afd3d5ff5c",
   "delta": {
-    "from": 30,
-    "file": "v/31/delta-from-30.bin",
-    "sha256": "7f1daf32ad621361ba1d8fa0af7391a0a8cb069afcb7198ad32ca874456d6280",
-    "size": 182,
-    "changed_bits": 21
+    "from": 31,
+    "file": "v/32/delta-from-31.bin",
+    "sha256": "9198b469aa30e8e6a1b0972cee3f202c24674583d08d9e91f2510f4fc75054f9",
+    "size": 237,
+    "changed_bits": 33
   },
   "exceptions": [],
   "sources": {
@@ -37,7 +37,7 @@
       "url": "https://raw.githubusercontent.com/blocklistproject/Lists/master/porn.txt"
     },
     "stevenblack": {
-      "count": 64339,
+      "count": 64348,
       "frozen": false,
       "mode": "enforce",
       "license": "MIT (hosts collection); CC BY 4.0 (porn extension data)",
@@ -46,7 +46,7 @@
   },
   "report": {
     "warnings": [
-      "hagezi: 102781 → 315077 breaks the change limit; using previous list"
+      "hagezi: 102781 → 314025 breaks the change limit; using previous list"
     ],
     "never_block_dropped": []
   }
